@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-bo7kew54\main.py", line 4
+    if2 a[0] == a[1] == a[2]:
+    ^^^
+SyntaxError: invalid syntax. Did you mean 'if'?
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-x7fi6l43\main.py", line 4
+    if2 a[0] == a[1] == a[2]:
+    ^^^
+SyntaxError: invalid syntax. Did you mean 'if'?
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uplq4rg0\main.py", line 4
+    if2 a[0] == a[1] == a[2]:
+    ^^^
+SyntaxError: invalid syntax. Did you mean 'if'?
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-k4qkc5so\main.py", line 4
+    if2 a[0] == a[1] == a[2]:
+    ^^^
+SyntaxError: invalid syntax. Did you mean 'if'?
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n8jssrf5\main.py", line 4
+    if2 a[0] == a[1] == a[2]:
+    ^^^
+SyntaxError: invalid syntax. Did you mean 'if'?

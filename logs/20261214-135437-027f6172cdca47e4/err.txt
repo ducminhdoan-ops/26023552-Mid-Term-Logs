@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zes402ju\main.py", line 9, in <module>
+    k[positives].append(duong)
+      ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-izry1vjm\main.py", line 15, in <module>
+    k[zeros].append(khong)
+      ^^^^^
+NameError: name 'zeros' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-aw3wn46w\main.py", line 12, in <module>
+    k[negatives].append(am)
+      ^^^^^^^^^
+NameError: name 'negatives' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8frpx7xq\main.py", line 9, in <module>
+    k[positives].append(duong)
+      ^^^^^^^^^
+NameError: name 'positives' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8buabupp\main.py", line 9, in <module>
+    k[positives].append(duong)
+      ^^^^^^^^^
+NameError: name 'positives' is not defined

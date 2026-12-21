@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-n8w7jaci\main.py", line 6, in <module>
+    while dodai > 0 and a[-1] < i:
+                        ~^^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-w2_ng69_\main.py", line 6, in <module>
+    while dodai > 0 and a[-1] < i:
+                        ~^^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9pyf49ac\main.py", line 6, in <module>
+    while dodai > 0 and a[-1] < i:
+                        ~^^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jaj6_rtc\main.py", line 6, in <module>
+    while dodai > 0 and a[-1] < i:
+                        ~^^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4too23vn\main.py", line 6, in <module>
+    while dodai > 0 and a[-1] < i:
+                        ~^^^^
+IndexError: list index out of range
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4gvxfdat\main.py", line 6, in <module>
+    while dodai > 0 and a[-1] < i:
+                        ~^^^^
+IndexError: list index out of range
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-4hmh6d2m\main.py", line 6, in <module>
+    while dodai > 0 and a[-1] < i:
+                        ~^^^^
+IndexError: list index out of range

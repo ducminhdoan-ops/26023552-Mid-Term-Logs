@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-v4fzlrqz\main.py", line 12, in <module>
+    k[positives] = []
+    ~^^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-290u5prb\main.py", line 20, in <module>
+    k[zeros] = []
+    ~^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-piyhb5al\main.py", line 16, in <module>
+    k[negatives] = []
+    ~^^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3hgndoma\main.py", line 12, in <module>
+    k[positives] = []
+    ~^^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-imfe4ym_\main.py", line 12, in <module>
+    k[positives] = []
+    ~^^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')

@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-f3an8twy\main.py", line 1, in <module>
+    x = int(input.split())
+            ^^^^^^^^^^^
+AttributeError: 'builtin_function_or_method' object has no attribute 'split'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1x1nqut_\main.py", line 1, in <module>
+    x = int(input.split())
+            ^^^^^^^^^^^
+AttributeError: 'builtin_function_or_method' object has no attribute 'split'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8782xxfs\main.py", line 1, in <module>
+    x = int(input.split())
+            ^^^^^^^^^^^
+AttributeError: 'builtin_function_or_method' object has no attribute 'split'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e7mil_a6\main.py", line 1, in <module>
+    x = int(input.split())
+            ^^^^^^^^^^^
+AttributeError: 'builtin_function_or_method' object has no attribute 'split'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-0sqvclul\main.py", line 1, in <module>
+    x = int(input.split())
+            ^^^^^^^^^^^
+AttributeError: 'builtin_function_or_method' object has no attribute 'split'

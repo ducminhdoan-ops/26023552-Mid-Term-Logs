@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i54pxrwg\main.py", line 7, in <module>
+    find.append(i,l)
+    ~~~~~~~~~~~^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-i_uiroyw\main.py", line 7, in <module>
+    find.append(i,l)
+    ~~~~~~~~~~~^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lgdy82er\main.py", line 7, in <module>
+    find.append(i,l)
+    ~~~~~~~~~~~^^^^^
+TypeError: list.append() takes exactly one argument (2 given)
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ilku8o0g\main.py", line 7, in <module>
+    find.append(i,l)
+    ~~~~~~~~~~~^^^^^
+TypeError: list.append() takes exactly one argument (2 given)

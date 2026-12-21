@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-sd27_k36\main.py", line 2
+    k = {'positives': 0,'negatives': 0,'zeros'; 0}
+                                             ^
+SyntaxError: ':' expected after dictionary key
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-16xckghb\main.py", line 2
+    k = {'positives': 0,'negatives': 0,'zeros'; 0}
+                                             ^
+SyntaxError: ':' expected after dictionary key
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-fybvl5ra\main.py", line 2
+    k = {'positives': 0,'negatives': 0,'zeros'; 0}
+                                             ^
+SyntaxError: ':' expected after dictionary key
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yr5z228v\main.py", line 2
+    k = {'positives': 0,'negatives': 0,'zeros'; 0}
+                                             ^
+SyntaxError: ':' expected after dictionary key
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jcmwc_rh\main.py", line 2
+    k = {'positives': 0,'negatives': 0,'zeros'; 0}
+                                             ^
+SyntaxError: ':' expected after dictionary key

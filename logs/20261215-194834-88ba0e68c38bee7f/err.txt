@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-eci8ne39\main.py", line 2
+    x = nhap(::-1)
+             ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nof4um63\main.py", line 2
+    x = nhap(::-1)
+             ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-gcd_8iuy\main.py", line 2
+    x = nhap(::-1)
+             ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-griq7vzr\main.py", line 2
+    x = nhap(::-1)
+             ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-exwc0siy\main.py", line 2
+    x = nhap(::-1)
+             ^
+SyntaxError: invalid syntax

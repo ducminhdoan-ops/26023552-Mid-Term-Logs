@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kje2sprn\main.py", line 4
+    if len(a) =< tu:
+              ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_kdw8mcf\main.py", line 4
+    if len(a) =< tu:
+              ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zp_w2hg3\main.py", line 4
+    if len(a) =< tu:
+              ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ddmorms5\main.py", line 4
+    if len(a) =< tu:
+              ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uz9_muo2\main.py", line 4
+    if len(a) =< tu:
+              ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rv4yg516\main.py", line 4
+    if len(a) =< tu:
+              ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-01pozy2z\main.py", line 4
+    if len(a) =< tu:
+              ^
+SyntaxError: invalid syntax

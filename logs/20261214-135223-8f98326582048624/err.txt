@@ -1,0 +1,12 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-8v0apkb5\main.py", line 21, in <module>
+    k[zeros].append[khong]
+    ~~~~~~~~~~~~~~~^^^^^^^
+TypeError: 'builtin_function_or_method' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-9728rosg\main.py", line 21, in <module>
+    k[zeros].append[khong]
+    ~~~~~~~~~~~~~~~^^^^^^^
+TypeError: 'builtin_function_or_method' object is not subscriptable

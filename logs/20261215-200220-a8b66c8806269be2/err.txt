@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_ypnabxn\main.py", line 4, in <module>
+    for k, v in tu2:
+        ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tg8t689a\main.py", line 4, in <module>
+    for k, v in tu2:
+        ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c1c5q1om\main.py", line 4, in <module>
+    for k, v in tu2:
+        ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-7q0kvz93\main.py", line 4, in <module>
+    for k, v in tu2:
+        ^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

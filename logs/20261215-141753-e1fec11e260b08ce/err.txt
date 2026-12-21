@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3rzup5w9\main.py", line 5, in <module>
+    if len(a) < tu:
+       ^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-qw1mecxn\main.py", line 5, in <module>
+    if len(a) < tu:
+       ^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vb3t8b5q\main.py", line 5, in <module>
+    if len(a) < tu:
+       ^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b_mc4n2l\main.py", line 5, in <module>
+    if len(a) < tu:
+       ^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-stcsrtxe\main.py", line 5, in <module>
+    if len(a) < tu:
+       ^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d6mvienm\main.py", line 5, in <module>
+    if len(a) < tu:
+       ^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-s38ikxux\main.py", line 5, in <module>
+    if len(a) < tu:
+       ^^^^^^^^^^^
+TypeError: '<' not supported between instances of 'int' and 'str'

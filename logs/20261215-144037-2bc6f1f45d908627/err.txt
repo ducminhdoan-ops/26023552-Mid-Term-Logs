@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-js_siek3\main.py", line 10, in <module>
+    print("".join(stack[:tu]))
+                  ^^^^^
+NameError: name 'stack' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-shkqalni\main.py", line 10, in <module>
+    print("".join(stack[:tu]))
+                  ^^^^^
+NameError: name 'stack' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jhbpirxx\main.py", line 10, in <module>
+    print("".join(stack[:tu]))
+                  ^^^^^
+NameError: name 'stack' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kam680k8\main.py", line 10, in <module>
+    print("".join(stack[:tu]))
+                  ^^^^^
+NameError: name 'stack' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rm445f_5\main.py", line 10, in <module>
+    print("".join(stack[:tu]))
+                  ^^^^^
+NameError: name 'stack' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-1a4zy5xe\main.py", line 10, in <module>
+    print("".join(stack[:tu]))
+                  ^^^^^
+NameError: name 'stack' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lksd6xx9\main.py", line 10, in <module>
+    print("".join(stack[:tu]))
+                  ^^^^^
+NameError: name 'stack' is not defined

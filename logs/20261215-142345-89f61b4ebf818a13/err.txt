@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ze2hvrg1\main.py", line 8, in <module>
+    print(*a.split())
+           ^^^^^^^
+AttributeError: 'list' object has no attribute 'split'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ja5twyip\main.py", line 8, in <module>
+    print(*a.split())
+           ^^^^^^^
+AttributeError: 'list' object has no attribute 'split'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-oy464hh8\main.py", line 8, in <module>
+    print(*a.split())
+           ^^^^^^^
+AttributeError: 'list' object has no attribute 'split'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-26atd05v\main.py", line 8, in <module>
+    print(*a.split())
+           ^^^^^^^
+AttributeError: 'list' object has no attribute 'split'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zd49snbt\main.py", line 8, in <module>
+    print(*a.split())
+           ^^^^^^^
+AttributeError: 'list' object has no attribute 'split'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-j78fidap\main.py", line 8, in <module>
+    print(*a.split())
+           ^^^^^^^
+AttributeError: 'list' object has no attribute 'split'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-rr8ovmdu\main.py", line 8, in <module>
+    print(*a.split())
+           ^^^^^^^
+AttributeError: 'list' object has no attribute 'split'

@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ygxf1lue\main.py", line 6, in <module>
+    if so[i] - so[i+1] > 0:
+       ~~^^^
+TypeError: list indices must be integers or slices, not str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-3p3n525o\main.py", line 6, in <module>
+    if so[i] - so[i+1] > 0:
+       ~~^^^
+TypeError: list indices must be integers or slices, not str
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-lkujkapy\main.py", line 6, in <module>
+    if so[i] - so[i+1] > 0:
+       ~~^^^
+TypeError: list indices must be integers or slices, not str
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-yeoj24yx\main.py", line 6, in <module>
+    if so[i] - so[i+1] > 0:
+       ~~^^^
+TypeError: list indices must be integers or slices, not str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-511i5thl\main.py", line 6, in <module>
+    if so[i] - so[i+1] > 0:
+       ~~^^^
+TypeError: list indices must be integers or slices, not str
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-474scf9o\main.py", line 6, in <module>
+    if so[i] - so[i+1] > 0:
+       ~~^^^
+TypeError: list indices must be integers or slices, not str
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wn1weq12\main.py", line 6, in <module>
+    if so[i] - so[i+1] > 0:
+       ~~^^^
+TypeError: list indices must be integers or slices, not str

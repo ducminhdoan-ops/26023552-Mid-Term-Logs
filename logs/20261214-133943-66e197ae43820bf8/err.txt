@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-t5t9x8b1\main.py", line 5, in <module>
+    if a not in l:
+       ^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jrpjcd5f\main.py", line 5, in <module>
+    if a not in l:
+       ^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-zsz6o1x0\main.py", line 5, in <module>
+    if a not in l:
+       ^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-e2fem_5p\main.py", line 5, in <module>
+    if a not in l:
+       ^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-u8u2ksuo\main.py", line 5, in <module>
+    if a not in l:
+       ^^^^^^^^^^
+TypeError: cannot use 'list' as a dict key (unhashable type: 'list')

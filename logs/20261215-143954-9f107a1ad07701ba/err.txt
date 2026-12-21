@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ofacytrh\main.py", line 6
+    while dodai > 0 and a[] and a[-1] < i:
+                          ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-o12z9f0s\main.py", line 6
+    while dodai > 0 and a[] and a[-1] < i:
+                          ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-c7fumy8h\main.py", line 6
+    while dodai > 0 and a[] and a[-1] < i:
+                          ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-cli74ujj\main.py", line 6
+    while dodai > 0 and a[] and a[-1] < i:
+                          ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-jzmnhhql\main.py", line 6
+    while dodai > 0 and a[] and a[-1] < i:
+                          ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-l7_fgcyf\main.py", line 6
+    while dodai > 0 and a[] and a[-1] < i:
+                          ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-y7vh3s78\main.py", line 6
+    while dodai > 0 and a[] and a[-1] < i:
+                          ^
+SyntaxError: invalid syntax

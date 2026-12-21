@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-hwckxos8\main.py", line 9, in <module>
+    k['positives'].append(duong)
+    ~^^^^^^^^^^^^^
+TypeError: 'set' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-nyydvmg7\main.py", line 15, in <module>
+    k['zeros'].append(khong)
+    ~^^^^^^^^^
+TypeError: 'set' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-uxi9qc24\main.py", line 12, in <module>
+    k['negatives'].append(am)
+    ~^^^^^^^^^^^^^
+TypeError: 'set' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-dqoekq73\main.py", line 9, in <module>
+    k['positives'].append(duong)
+    ~^^^^^^^^^^^^^
+TypeError: 'set' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ybreh4qq\main.py", line 9, in <module>
+    k['positives'].append(duong)
+    ~^^^^^^^^^^^^^
+TypeError: 'set' object is not subscriptable

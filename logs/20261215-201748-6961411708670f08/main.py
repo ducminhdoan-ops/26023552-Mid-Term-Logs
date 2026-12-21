@@ -1,0 +1,1 @@
+nhap = list(map(int,input(),split()))

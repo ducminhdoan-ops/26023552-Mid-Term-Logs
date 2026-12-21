@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-ll2nyt3o\main.py", line 3, in <module>
+    if a+b > c or a+c > b or b+c > a:
+         ^
+NameError: name 'b' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-x5zk74vz\main.py", line 3, in <module>
+    if a+b > c or a+c > b or b+c > a:
+         ^
+NameError: name 'b' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_ymc24ar\main.py", line 3, in <module>
+    if a+b > c or a+c > b or b+c > a:
+         ^
+NameError: name 'b' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wrno9fib\main.py", line 3, in <module>
+    if a+b > c or a+c > b or b+c > a:
+         ^
+NameError: name 'b' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-d2gjywmc\main.py", line 3, in <module>
+    if a+b > c or a+c > b or b+c > a:
+         ^
+NameError: name 'b' is not defined

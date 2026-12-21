@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-wzojvp_6\main.py", line 5
+    for i in range(len(so)-1)
+                             ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-tmvol047\main.py", line 5
+    for i in range(len(so)-1)
+                             ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-r9qmytgl\main.py", line 5
+    for i in range(len(so)-1)
+                             ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-6d8l4sqm\main.py", line 5
+    for i in range(len(so)-1)
+                             ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-vj2bvfvb\main.py", line 5
+    for i in range(len(so)-1)
+                             ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-b92nne61\main.py", line 5
+    for i in range(len(so)-1)
+                             ^
+SyntaxError: expected ':'
+=== #7 ===
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-kpk1qeez\main.py", line 5
+    for i in range(len(so)-1)
+                             ^
+SyntaxError: expected ':'

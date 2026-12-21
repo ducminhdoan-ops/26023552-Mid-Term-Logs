@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-buev1428\main.py", line 1, in <module>
+    nhap = tuple(int, input().split())
+TypeError: tuple expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-p78e0r_r\main.py", line 1, in <module>
+    nhap = tuple(int, input().split())
+TypeError: tuple expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-_7hn3rn6\main.py", line 1, in <module>
+    nhap = tuple(int, input().split())
+TypeError: tuple expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-00457njx\main.py", line 1, in <module>
+    nhap = tuple(int, input().split())
+TypeError: tuple expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Temp\py-run-5vkrwtjf\main.py", line 1, in <module>
+    nhap = tuple(int, input().split())
+TypeError: tuple expected at most 1 argument, got 2
